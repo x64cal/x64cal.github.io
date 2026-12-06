@@ -29,7 +29,7 @@ export const sbar = {
   situation:
     "Certified Nursing Assistant working overnight shifts at St. Joseph Residence in New London, Wisconsin.",
   background:
-    "Nursing Assistant graduate from Fox Valley Technical College, BLS certified, and now a paramedic and nursing student, starting with EMT in spring 2027. Self-taught programming background that started with Java and now includes C++ and assembly.",
+    "Nursing Assistant graduate from Fox Valley Technical College, BLS certified, and now a paramedic and nursing student. Self-taught programming background that started with Java and now includes C++ and assembly.",
   assessment:
     "Steady on nights, good with residents and families, and quick with new systems and equipment. Starting EMT in spring 2027 and phlebotomy in summer 2027.",
   recommendation:
