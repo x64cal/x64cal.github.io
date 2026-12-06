@@ -1,6 +1,6 @@
 export const metadata = {
   title: "Study",
-  description: "Free, open-source study tools I built for EMS and nursing: ECG rhythms, NREMT and CNA practice, EMS drugs, and med math.",
+  description: "Free, open-source study tools I built for EMS and nursing: ECG rhythms, NREMT, CNA and A&P practice, EMS drugs, and med math.",
 };
 
 const tools = [
@@ -24,6 +24,13 @@ const tools = [
     tags: ["50 Qs", "Phone an LPN"],
     url: "https://x64cal.github.io/cna-quiz/",
     accent: "var(--lime)",
+  },
+  {
+    name: "A&P Quiz",
+    blurb: "Anatomy and physiology across every body system, reworded every time, with mnemonics and a heart blood flow drill.",
+    tags: ["105 Qs", "Flow drill"],
+    url: "https://x64cal.github.io/ap-quiz/",
+    accent: "var(--alert)",
   },
   {
     name: "EMS Drug Deck",
