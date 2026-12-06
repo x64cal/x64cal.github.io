@@ -8,7 +8,7 @@ const DESC = "Healthcare worker who also writes code. Headed for the ER, buildin
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: `${site.name} | CNA`, template: `%s | ${site.name}` },
+  title: { default: `${site.name} | ${site.role}`, template: `%s | ${site.name}` },
   description: DESC,
   openGraph: {
     title: `${site.name} | ${site.role}`,
