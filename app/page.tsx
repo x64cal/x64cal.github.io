@@ -5,7 +5,6 @@ import { getEntries } from "@/lib/content";
 import EntryList from "@/components/EntryList";
 import ProjectBoard from "@/components/ProjectBoard";
 import Timeline from "@/components/Timeline";
-import Ecg from "@/components/Ecg";
 import Badge from "@/components/Badge";
 import Status from "@/components/Status";
 
@@ -28,7 +27,6 @@ export default function Home() {
   return (
     <>
       <section className="hero-band">
-        <Ecg />
         <div className="hero-inner">
           <div className="hero-text">
             <div className="vitals" aria-hidden="true">
