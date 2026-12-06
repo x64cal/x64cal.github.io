@@ -12,7 +12,7 @@ A study tool for anatomy and physiology, the class that sits under everything el
 ## What it does
 
 - A quiz mode with over 100 questions across every body system. Each question comes up in one of a few different wordings, so you learn the concept instead of memorizing one sentence, with shuffled answers, instant feedback, and an explanation plus a memory hook on every answer
-- A "Phone a lab partner" button that gives one hint per question without giving the answer away
+- A "Phone a Calvin" button where I give you one hint per question without giving the answer away
 - No-repeat flow: questions you get right drop out of rotation until you clear the deck. Progress saves on your device
 - A study mode with every question, answer, and explanation grouped by system
 - A memory tab with the classic mnemonics: heart valves, the twelve cranial nerves, white blood cells, layers of the epidermis, vertebrae counts, and more
