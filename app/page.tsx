@@ -38,10 +38,13 @@ export default function Home() {
               <span>SHIFT <b>NOC</b></span>
             </div>
             <Status />
-            <h1>
-              Calvin <Nurse className="hero-nurse" />
-              <br />
-              <span className="glow">Spear</span>
+            <h1 className="hero-name">
+              <span>
+                Calvin
+                <br />
+                <span className="glow">Spear</span>
+              </span>
+              <Nurse className="hero-nurse" />
             </h1>
             <p className="lede">
               Healthcare worker who also writes code. Headed for the ER, building things along the way.
