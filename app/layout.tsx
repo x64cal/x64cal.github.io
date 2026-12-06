@@ -3,7 +3,7 @@ import "./globals.css";
 import Nav from "@/components/Nav";
 import { site } from "@/lib/site";
 
-const SITE_URL = "https://x64cal.github.io/calvin-site";
+const SITE_URL = "https://x64cal.github.io";
 const DESC = "Healthcare worker who also writes code. Headed for the ER, building things along the way. Resume, projects, and notes from medicine and tech.";
 
 export const metadata: Metadata = {
