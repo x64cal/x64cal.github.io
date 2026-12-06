@@ -12,6 +12,7 @@ A study tool I built for myself while prepping for EMT, then opened up for anyon
 ## What it does
 
 - A quiz mode with a generated strip and four choices, a running score and streak, and a full breakdown after each answer
+- No-repeat flow: a rhythm you call correctly drops out until you clear the deck, and a "Phone a paramedic" button gives one hint when you are stuck
 - A reference mode with every rhythm, its strip, and what to look for
 - Covers the core rhythms: normal sinus, sinus brady and tach, SVT, a-fib, a-flutter, V-tach, V-fib, and asystole
 

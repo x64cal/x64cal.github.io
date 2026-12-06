@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: { default: `${site.name} | CNA`, template: `%s | ${site.name}` },
   description: DESC,
   openGraph: {
-    title: `${site.name} — ${site.role}`,
+    title: `${site.name} | ${site.role}`,
     description: DESC,
     url: SITE_URL + "/",
     siteName: site.name,
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — ${site.role}`,
+    title: `${site.name} | ${site.role}`,
     description: DESC,
     images: [`${SITE_URL}/og.png`],
   },

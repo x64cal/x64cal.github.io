@@ -11,6 +11,7 @@ A practice quiz I built for the CNA / nurse aide exam, in the same style as my N
 
 ## What it does
 
+- Questions come up in random order and in one of a few different wordings, so you learn the concept instead of memorizing one exact sentence
 - A quiz mode with shuffled answers, instant feedback, a running score and streak, and an explanation plus a "remember this" hook on every question
 - A "Phone an LPN" button that calls in one in-character hint per question, pointing you toward the answer without giving it away
 - No-repeat flow: questions you get right drop out of rotation until you clear the deck, and nothing repeats until the rest has come up. Progress saves on your device

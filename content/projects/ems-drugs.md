@@ -12,7 +12,7 @@ A study deck I built for the EMS and paramedic drugs you have to know cold, then
 ## What it does
 
 - Flashcards that flip for the full picture on each drug, with a "got it" marker and a shuffle, and your progress saved on your device
-- A quiz generated straight from the drug data, with instant feedback and no-repeat mastery so a drug you get right drops out until you clear the deck
+- A quiz generated straight from the drug data, with varied question wording and a fresh set of wrong answers every time, instant feedback, and no-repeat mastery so a drug you get right drops out until you clear the deck
 - A clean alphabetized list of every drug for a fast scan
 - Installs to your phone's home screen and works offline
 

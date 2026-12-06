@@ -11,7 +11,7 @@ A tool I built to drill the dosage and drip math that trips people up on the EMS
 
 ## What it does
 
-- A practice mode with generated problems you solve by typing the answer, and a step-by-step worked solution the moment you get one wrong. Filter by problem type or go mixed, with a running score and streak
+- A practice mode with generated problems (new numbers and new wording every time) you solve by typing the answer, and a step-by-step worked solution the moment you get one wrong. Filter by problem type or go mixed, with a running score and streak
 - Live calculators for every formula: drip rate, pump rate, weight-based dose, volume to draw, mcg/kg/min drips, and pounds to kilograms
 - A formula reference on one page
 - Installs to your phone's home screen and works offline

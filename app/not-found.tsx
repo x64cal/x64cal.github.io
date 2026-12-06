@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export const metadata = { title: "404 — Flatline" };
+export const metadata = { title: "404 | Flatline" };
 
 export default function NotFound() {
   return (
