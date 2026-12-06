@@ -376,3 +376,4 @@ main { padding: clamp(40px, 7vw, 88px) 0 96px; }
 /* keep the header tag on one line on small phones */
 .brand::after { white-space: nowrap; }
 @media (max-width: 380px) { .brand { font-size: .95rem; } .brand::after { font-size: .74rem; } }
+.vcard-num .lab .rhythm { color: var(--cyan); }
