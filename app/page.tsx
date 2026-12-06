@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Nurse from "@/components/Nurse";
 import { site, sbar } from "@/lib/site";
 import { getEntries } from "@/lib/content";
 import EntryList from "@/components/EntryList";
@@ -38,7 +39,7 @@ export default function Home() {
             </div>
             <Status />
             <h1>
-              Calvin
+              Calvin <Nurse className="hero-nurse" />
               <br />
               <span className="glow">Spear</span>
             </h1>

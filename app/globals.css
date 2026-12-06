@@ -61,9 +61,8 @@ p { margin: 0 0 1em; }
 /* Header */
 .site-header { border-bottom: 1px solid var(--line); background: rgba(7,13,17,.8); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 10; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; flex-wrap: wrap; }
-.brand { font-weight: 700; color: var(--ink); text-decoration: none; font-size: 1.04rem; display: inline-flex; align-items: center; gap: 8px; }
-.brand-nurse { flex: none; filter: drop-shadow(0 0 4px color-mix(in srgb, var(--cyan) 45%, transparent)); }
-.brand::after { content: "/ Paramedic · Nursing"; color: var(--cyan); font-family: var(--mono); font-weight: 500; font-size: .9rem; }
+.brand { font-weight: 700; color: var(--ink); text-decoration: none; font-size: 1.04rem; }
+.brand::after { content: " / Paramedic · Nursing"; color: var(--cyan); font-family: var(--mono); font-weight: 500; font-size: .9rem; }
 .nav { display: flex; gap: 2px; flex-wrap: wrap; }
 .nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 6px; font-weight: 500; font-size: .95rem; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--cyan); background: var(--panel2); }
@@ -107,6 +106,7 @@ main { padding: clamp(40px, 7vw, 88px) 0 96px; }
   color: var(--band-ink);
   font-weight: 600;
 }
+.hero-nurse { height: .82em; width: auto; vertical-align: -0.02em; margin-left: .08em; filter: drop-shadow(0 0 10px rgba(79,227,207,.35)); }
 .hero-band h1 .glow { color: var(--cyan); text-shadow: 0 0 22px rgba(79,227,207,.22); }
 .hero-band .lede { color: var(--muted); margin-bottom: 0; }
 
