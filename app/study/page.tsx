@@ -28,7 +28,7 @@ const tools = [
   {
     name: "A&P Quiz",
     blurb: "Anatomy and physiology across every body system, reworded every time, with mnemonics and a heart blood flow drill.",
-    tags: ["105 Qs", "Flow drill"],
+    tags: ["245 Qs", "Flow drill"],
     url: "https://x64cal.github.io/ap-quiz/",
     accent: "var(--alert)",
   },
