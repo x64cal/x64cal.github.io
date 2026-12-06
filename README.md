@@ -2,7 +2,7 @@
 
 My personal site, where the medicine and the code both live. Resume, projects, milestones, and notes, with a look built to feel like a patient monitor.
 
-### ▶️ **[x64cal.github.io/calvin-site](https://x64cal.github.io/calvin-site/)**
+### ▶️ **[calvinspear.com](https://calvinspear.com)**
 
 ---
 
