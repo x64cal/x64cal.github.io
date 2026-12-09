@@ -11,7 +11,7 @@ const SHIFT_END = 6 * 60 + 30;    // 6:30 AM
 const WORK_NIGHTS = new Set([1, 2, 3, 4, 5, 6]); // nights a shift begins: Mon–Sat (Sun off)
 const CHURCH = { day: 0, start: 9 * 60, end: 10 * 60 + 30 }; // Sunday morning
 
-const DEFAULT_LINE = "Paramedic and nursing student";
+const DEFAULT_LINE = "EMT and nursing student";
 
 function centralNow(): { day: number; mins: number } {
   const parts = new Intl.DateTimeFormat("en-US", {

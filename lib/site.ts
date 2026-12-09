@@ -2,7 +2,7 @@
 
 export const site = {
   name: "Calvin Spear",
-  role: "Paramedic and Nursing student",
+  role: "EMT and Nursing student",
   location: "Appleton, Wisconsin",
   email: "calvinmspear@gmail.com",
   linkedin: "https://www.linkedin.com/in/calvin-spear-8bb764317",
@@ -20,7 +20,7 @@ export const about = {
     "After I finished high school in 2022 I eventually took my stab at college, and honestly that first run was more exploring than studying. I had my fun and mostly figured out what I did not want to do with my life, which counts for something. By then AI was taking off fast too, and watching it reshape the field I grew up in was strange. The thing I had spent my whole life getting good at was suddenly something a machine could do, and it made me stop and ask what I actually wanted to build my life around.",
     "Then the road changed everything. My friend Damyen lost his life in a semi collision. Losing him like that put something in me, and I started working toward becoming an EMT so I could be the person who shows up when it goes wrong.",
     "While I was heading into EMT training, I got hit by a semi on my own bike. The same kind of collision that took Damyen, and somehow I was spared. The months of physical therapy after that were hard, and for a lot of it I felt like my purpose had gotten knocked loose, like I wasn't sure what I was even here for anymore. But I kept coming back to my surgeon. The work he did putting my leg back together was incredible, and sitting with that is what gave me my answer. I want to be part of that, the kind of care that hands someone their life back the way mine was handed back to me.",
-    "So that is where I am headed. I have my CNA, and now I am a paramedic and nursing student, starting with EMT this spring, aiming for emergency and trauma care. And I am not leaving the tech behind. The people who understand both the medicine and the machines are going to build the next generation of ER tools, and I plan to be one of them.",
+    "So that is where I am headed. I have my CNA, and now I am an EMT and nursing student, starting with EMT this spring, aiming for emergency and trauma care. And I am not leaving the tech behind. The people who understand both the medicine and the machines are going to build the next generation of ER tools, and I plan to be one of them.",
   ],
 };
 
@@ -29,7 +29,7 @@ export const sbar = {
   situation:
     "Certified Nursing Assistant working overnight shifts at St. Joseph Residence in New London, Wisconsin.",
   background:
-    "Nursing Assistant graduate from Fox Valley Technical College, BLS certified, and now a paramedic and nursing student, resuming EMT in spring 2027. Self-taught programming background that started with Java and now includes C++ and assembly.",
+    "Nursing Assistant graduate from Fox Valley Technical College, BLS certified, and now an EMT and nursing student, resuming EMT in spring 2027. Self-taught programming background that started with Java and now includes C++ and assembly.",
   assessment:
     "Steady on nights, good with residents and families, and quick with new systems and equipment. Resuming EMT in spring 2027 and starting phlebotomy in summer 2027.",
   recommendation:

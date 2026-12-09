@@ -62,7 +62,7 @@ p { margin: 0 0 1em; }
 .site-header { border-bottom: 1px solid var(--line); background: rgba(7,13,17,.8); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 10; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; flex-wrap: wrap; }
 .brand { font-weight: 700; color: var(--ink); text-decoration: none; font-size: 1.04rem; }
-.brand::after { content: " / Paramedic · Nursing"; color: var(--cyan); font-family: var(--mono); font-weight: 500; font-size: .9rem; }
+.brand::after { content: " / EMT · Nursing"; color: var(--cyan); font-family: var(--mono); font-weight: 500; font-size: .9rem; }
 .nav { display: flex; gap: 2px; flex-wrap: wrap; }
 .nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 6px; font-weight: 500; font-size: .95rem; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--cyan); background: var(--panel2); }

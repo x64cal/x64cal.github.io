@@ -10,7 +10,7 @@ My personal site, where the medicine and the code both live. Resume, projects, m
 
 - 🫀 A home page with a live "what I'm probably doing" status (keyed to my shift schedule), a vitals card with a drifting heart rate, and an SBAR handoff that introduces me in the format nurses use at shift change
 - 📂 **Projects** — the tools and apps I've built, medical and tech
-- 🗓️ **Milestones** — the road from CNA to paramedic and RN, certs and jobs and school
+- 🗓️ **Milestones** — the road from CNA to EMT and RN, certs and jobs and school
 - 📝 **Notes** — short pieces on where I'm headed and what I'm learning
 - 📄 A resume page, all driven from one data file
 
