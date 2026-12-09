@@ -37,22 +37,12 @@ export default function ModulePage({ params }: { params: { module: string } }) {
       <div className="learn-how">
         <h2>How to use this</h2>
         <ol>
-          <li>Go in order. The first few lessons are the vocabulary everything else is built on.</li>
-          <li>Read a lesson, then answer its &quot;Check yourself&quot; questions without scrolling back up.</li>
-          <li>
-            Missed one? Reread that section.
-            {m.quizUrl ? (
-              <>
-                {" "}
-                Got them all? Take that topic&apos;s section of the <a href={m.quizUrl}>{m.quizName}</a>, which goes
-                deeper.
-              </>
-            ) : null}
-          </li>
-          <li>Come back the next day and redo the checks. Recall a day later is what sticks on test day.</li>
+          {m.howTo.map((h) => (
+            <li key={h}>{h}</li>
+          ))}
         </ol>
         <p className="learn-total">
-          {lessons.length} lessons, about {Math.round(total / 60)} hours of reading total. Progress saves in your browser.
+          {lessons.length} {m.unit.toLowerCase()}s, about {total >= 90 ? `${Math.round(total / 60)} hours` : `${total} minutes`} total. Progress saves in your browser.
         </p>
       </div>
 

@@ -16,7 +16,7 @@ export function readProgress(): Record<string, boolean> {
   }
 }
 
-function savePassed(id: string) {
+export function savePassed(id: string) {
   try {
     const p = readProgress();
     p[id] = true;

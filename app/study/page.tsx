@@ -12,6 +12,13 @@ const tools = [
     accent: "var(--lime)",
   },
   {
+    name: "CNA Skills Drills",
+    blurb: "Every Wisconsin nurse aide skill as a drag-and-drop drill. Put the steps in order until you can do it in your sleep.",
+    tags: ["18 skills", "Drag to order"],
+    url: "/learn/cna-skills/",
+    accent: "var(--lime)",
+  },
+  {
     name: "ECG Rhythm Trainer",
     blurb: "Live monitor-style rhythm strips. Call the rhythm, learn the tells, and phone a paramedic for a hint.",
     tags: ["9 rhythms", "No-repeat"],

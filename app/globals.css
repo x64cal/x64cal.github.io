@@ -418,3 +418,27 @@ main { padding: clamp(40px, 7vw, 88px) 0 96px; }
 .learn-module-title { font-size: 1.35rem; font-weight: 600; letter-spacing: -0.01em; }
 .learn-module-blurb { color: var(--muted); line-height: 1.5; flex: 1; }
 .learn-module-go { color: var(--lime); font-family: var(--mono); font-size: .8rem; margin-top: 4px; }
+
+/* drag-to-order skill drills */
+.steps { margin-top: 40px; padding-top: 8px; border-top: 1px solid var(--line); }
+.steps h2 { font-size: 1.45rem; margin: 1.2em 0 .3em; }
+.step-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.step { display: grid; grid-template-columns: 28px 28px 1fr auto; gap: 8px; align-items: center; padding: 10px 10px 10px 6px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); transition: border-color .15s, background .15s, box-shadow .15s; user-select: none; }
+.step.dragging { border-color: var(--cyan); background: var(--panel2); box-shadow: 0 10px 30px -12px rgba(0,0,0,.8); }
+.step.right { border-color: var(--lime); background: rgba(166, 240, 90, .07); }
+.step.wrong { border-color: var(--alert); background: rgba(255, 90, 77, .07); }
+.step-grip { cursor: grab; touch-action: none; color: var(--muted); font-size: 1.1rem; text-align: center; line-height: 1; padding: 8px 0; letter-spacing: -3px; }
+.step.dragging .step-grip { cursor: grabbing; color: var(--cyan); }
+.step-n { font-family: var(--mono); font-size: .8rem; color: var(--cyan); text-align: center; }
+.step.wrong .step-n { color: var(--alert); }
+.step.right .step-n { color: var(--lime); }
+.step-text { font-size: .97rem; line-height: 1.45; }
+.step-arrows { display: flex; gap: 4px; }
+.step-arrows button { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--muted); font: inherit; cursor: pointer; }
+.step-arrows button:hover:not(:disabled) { border-color: var(--cyan); color: var(--cyan); }
+.step-arrows button:disabled { opacity: .3; cursor: default; }
+.step-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.step-actions .btn { background: transparent; font: inherit; font-weight: 600; cursor: pointer; }
+.step-actions .btn.primary { background: var(--cyan); color: #04120f; }
+.step-actions .btn:disabled { opacity: .5; cursor: default; }
+@media (max-width: 560px) { .step { grid-template-columns: 26px 22px 1fr; } .step-arrows { grid-column: 3; justify-content: flex-end; } }

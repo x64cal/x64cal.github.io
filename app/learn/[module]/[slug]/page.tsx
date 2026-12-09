@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { MODULES, getModule, getLessons } from "@/lib/learn";
 import { toHtml } from "@/lib/content";
 import CheckYourself from "@/components/CheckYourself";
+import StepOrder from "@/components/StepOrder";
 
 type P = { params: { module: string; slug: string } };
 
@@ -34,7 +35,7 @@ export default async function LessonPage({ params }: P) {
         {m.title}
       </Link>
       <p className="lesson-kicker">
-        Lesson {l.order} of {lessons.length} · {l.part} · {l.minutes} min
+        {m.unit} {l.order} of {lessons.length} · {l.part} · {l.minutes} min
       </p>
       <h1 style={{ fontSize: "clamp(2rem, 5vw, 3rem)" }}>{l.title}</h1>
       <p className="lesson-sum">{l.summary}</p>
@@ -51,6 +52,8 @@ export default async function LessonPage({ params }: P) {
       ) : null}
 
       <div className="prose" dangerouslySetInnerHTML={{ __html: body }} />
+
+      {l.steps.length ? <StepOrder id={`${m.slug}/${l.slug}`} steps={l.steps} /> : null}
 
       {l.checks.length ? <CheckYourself id={`${m.slug}/${l.slug}`} checks={l.checks} /> : null}
 

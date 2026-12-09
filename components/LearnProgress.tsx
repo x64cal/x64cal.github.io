@@ -6,7 +6,7 @@ import { readProgress } from "./CheckYourself";
 
 type Item = { slug: string; order: number; part: string; title: string; summary: string; minutes: number };
 
-// Lesson list on the module index, with a check mark for lessons cleared in this browser.
+// Lesson list on the module index, with a check mark for cleared in this browser.
 export default function LearnProgress({ module, lessons }: { module: string; lessons: Item[] }) {
   const [done, setDone] = useState<Record<string, boolean>>({});
   useEffect(() => setDone(readProgress()), []);
@@ -24,7 +24,7 @@ export default function LearnProgress({ module, lessons }: { module: string; les
       <div className="learn-bar" aria-label="Progress">
         <div className="learn-bar-fill" style={{ width: `${(cleared / Math.max(lessons.length, 1)) * 100}%` }} />
         <span>
-          {cleared} of {lessons.length} lessons cleared
+          {cleared} of {lessons.length} cleared
         </span>
       </div>
       {parts.map((p) => (

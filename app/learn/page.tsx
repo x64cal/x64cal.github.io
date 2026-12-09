@@ -23,7 +23,7 @@ export default function Learn() {
           return (
             <Link key={m.slug} href={`/learn/${m.slug}/`} className="learn-module">
               <span className="learn-module-kicker">
-                {lessons.length} lessons · about {Math.round(minutes / 60)} hours
+                {lessons.length} {m.unit.toLowerCase()}s · about {minutes >= 90 ? `${Math.round(minutes / 60)} hours` : `${minutes} min`}
               </span>
               <span className="learn-module-title">{m.title}</span>
               <span className="learn-module-blurb">{m.blurb}</span>
