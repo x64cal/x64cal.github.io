@@ -7,7 +7,7 @@ import { readProgress } from "./CheckYourself";
 type Item = { slug: string; order: number; part: string; title: string; summary: string; minutes: number };
 
 // Lesson list on the module index, with a check mark for lessons cleared in this browser.
-export default function LearnProgress({ lessons }: { lessons: Item[] }) {
+export default function LearnProgress({ module, lessons }: { module: string; lessons: Item[] }) {
   const [done, setDone] = useState<Record<string, boolean>>({});
   useEffect(() => setDone(readProgress()), []);
 
@@ -17,7 +17,7 @@ export default function LearnProgress({ lessons }: { lessons: Item[] }) {
     if (last && last.part === l.part) last.items.push(l);
     else parts.push({ part: l.part, items: [l] });
   }
-  const cleared = lessons.filter((l) => done[l.slug]).length;
+  const cleared = lessons.filter((l) => done[`${module}/${l.slug}`]).length;
 
   return (
     <>
@@ -33,13 +33,13 @@ export default function LearnProgress({ lessons }: { lessons: Item[] }) {
           <ol className="learn-list">
             {p.items.map((l) => (
               <li key={l.slug}>
-                <Link href={`/learn/${l.slug}/`} className={done[l.slug] ? "cleared" : ""}>
+                <Link href={`/learn/${module}/${l.slug}/`} className={done[`${module}/${l.slug}`] ? "cleared" : ""}>
                   <span className="learn-num">{String(l.order).padStart(2, "0")}</span>
                   <span className="learn-text">
                     <span className="learn-title">{l.title}</span>
                     <span className="learn-sum">{l.summary}</span>
                   </span>
-                  <span className="learn-meta">{done[l.slug] ? "✓ cleared" : `${l.minutes} min`}</span>
+                  <span className="learn-meta">{done[`${module}/${l.slug}`] ? "✓ cleared" : `${l.minutes} min`}</span>
                 </Link>
               </li>
             ))}

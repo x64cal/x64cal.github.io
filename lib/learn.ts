@@ -2,9 +2,36 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 
-// The A&P learning module. Each lesson is a markdown file in /content/learn.
-// Front matter holds the unit info and the "check yourself" questions;
-// the body is the lesson itself.
+// The Learn section. Each module is a folder in /content/learn, listed in
+// MODULES below. Each lesson is a markdown file in that folder: front matter
+// holds the lesson info and the "check yourself" questions, the body is the lesson.
+//
+// To add a module: add an entry to MODULES and make content/learn/<slug>/.
+
+export type Module = {
+  slug: string;
+  title: string;
+  short: string; // nav-friendly name
+  intro: string;
+  blurb: string; // one line for the Learn hub
+  quizName?: string;
+  quizUrl?: string;
+  note?: string;
+};
+
+export const MODULES: Module[] = [
+  {
+    slug: "anatomy-physiology",
+    title: "Anatomy & Physiology",
+    short: "A&P",
+    intro:
+      "Anatomy and physiology from zero. Anatomy is what the body is built from and where things are. Physiology is how those parts work. Every nursing and EMS class after this one assumes you know both, so this is where I started, and I wrote it the way I wish someone had explained it to me.",
+    blurb: "Every body system from zero, with self-checks that lead into the A&P Quiz.",
+    quizName: "A&P Quiz",
+    quizUrl: "https://x64cal.github.io/ap-quiz/",
+    note: "Written at an intro A&P level as a study aid. It doesn't replace your textbook or your instructor, and if they say something different, go with them.",
+  },
+];
 
 export type Check = {
   q: string;
@@ -14,6 +41,7 @@ export type Check = {
 };
 
 export type Lesson = {
+  module: string;
   slug: string;
   order: number;
   part: string;
@@ -26,11 +54,14 @@ export type Lesson = {
   body: string;
 };
 
-const dir = path.join(process.cwd(), "content", "learn");
+const root = path.join(process.cwd(), "content", "learn");
 
-export const AP_QUIZ_URL = "https://x64cal.github.io/ap-quiz/";
+export function getModule(slug: string): Module | undefined {
+  return MODULES.find((m) => m.slug === slug);
+}
 
-export function getLessons(): Lesson[] {
+export function getLessons(module: string): Lesson[] {
+  const dir = path.join(root, module);
   if (!fs.existsSync(dir)) return [];
   return fs
     .readdirSync(dir)
@@ -38,6 +69,7 @@ export function getLessons(): Lesson[] {
     .map((file) => {
       const { data, content } = matter(fs.readFileSync(path.join(dir, file), "utf8"));
       return {
+        module,
         slug: file.replace(/\.md$/, "").replace(/^\d+-/, ""),
         order: Number(data.order ?? 0),
         part: data.part ?? "",
@@ -51,8 +83,4 @@ export function getLessons(): Lesson[] {
       } as Lesson;
     })
     .sort((a, b) => a.order - b.order);
-}
-
-export function getLesson(slug: string): Lesson | undefined {
-  return getLessons().find((l) => l.slug === slug);
 }

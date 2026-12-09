@@ -8,7 +8,7 @@ const tools = [
     name: "Learn A&P",
     blurb: "A from-zero anatomy and physiology course: fifteen short lessons, every body system, with self-checks that lead into the A&P Quiz.",
     tags: ["15 lessons", "Beginner"],
-    url: "/learn/",
+    url: "/learn/anatomy-physiology/",
     accent: "var(--lime)",
   },
   {

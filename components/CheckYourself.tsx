@@ -16,25 +16,25 @@ export function readProgress(): Record<string, boolean> {
   }
 }
 
-function savePassed(slug: string) {
+function savePassed(id: string) {
   try {
     const p = readProgress();
-    p[slug] = true;
+    p[id] = true;
     localStorage.setItem(KEY, JSON.stringify(p));
   } catch {
     /* storage blocked, progress just won't stick */
   }
 }
 
-export default function CheckYourself({ slug, checks }: { slug: string; checks: Check[] }) {
+export default function CheckYourself({ id, checks }: { id: string; checks: Check[] }) {
   const [picked, setPicked] = useState<(number | null)[]>(() => checks.map(() => null));
   const answered = picked.filter((p) => p !== null).length;
   const right = picked.filter((p, i) => p === checks[i].answer).length;
   const done = answered === checks.length;
 
   useEffect(() => {
-    if (done && right === checks.length) savePassed(slug);
-  }, [done, right, checks.length, slug]);
+    if (done && right === checks.length) savePassed(id);
+  }, [done, right, checks.length, id]);
 
   return (
     <section className="checks" aria-label="Check yourself">

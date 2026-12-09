@@ -411,3 +411,10 @@ main { padding: clamp(40px, 7vw, 88px) 0 96px; }
 .lesson-nav a:hover { border-color: var(--cyan); }
 .lesson-nav a.next { text-align: right; }
 .lesson-nav a span { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
+.learn-modules { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin-top: 28px; }
+.learn-module { display: flex; flex-direction: column; gap: 8px; padding: 22px; border: 1px solid var(--line); border-left: 3px solid var(--lime); border-radius: 14px; background: var(--panel); color: var(--ink); text-decoration: none; }
+.learn-module:hover { border-color: var(--cyan); background: var(--panel2); }
+.learn-module-kicker { font-family: var(--mono); font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.learn-module-title { font-size: 1.35rem; font-weight: 600; letter-spacing: -0.01em; }
+.learn-module-blurb { color: var(--muted); line-height: 1.5; flex: 1; }
+.learn-module-go { color: var(--lime); font-family: var(--mono); font-size: .8rem; margin-top: 4px; }

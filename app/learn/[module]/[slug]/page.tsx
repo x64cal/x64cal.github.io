@@ -1,31 +1,37 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getLessons, getLesson, AP_QUIZ_URL } from "@/lib/learn";
+import { MODULES, getModule, getLessons } from "@/lib/learn";
 import { toHtml } from "@/lib/content";
 import CheckYourself from "@/components/CheckYourself";
 
+type P = { params: { module: string; slug: string } };
+
 export function generateStaticParams() {
-  return getLessons().map((l) => ({ slug: l.slug }));
+  return MODULES.flatMap((m) => getLessons(m.slug).map((l) => ({ module: m.slug, slug: l.slug })));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
-  const l = getLesson(params.slug);
-  return { title: l ? `${l.title} · Learn A&P` : "Learn A&P", description: l?.summary };
+export function generateMetadata({ params }: P) {
+  const m = getModule(params.module);
+  const l = getLessons(params.module).find((x) => x.slug === params.slug);
+  return { title: l && m ? `${l.title} · ${m.short}` : "Learn", description: l?.summary };
 }
 
-export default async function LessonPage({ params }: { params: { slug: string } }) {
-  const lessons = getLessons();
+export default async function LessonPage({ params }: P) {
+  const m = getModule(params.module);
+  if (!m) notFound();
+  const lessons = getLessons(m.slug);
   const i = lessons.findIndex((l) => l.slug === params.slug);
   if (i < 0) notFound();
   const l = lessons[i];
   const prev = lessons[i - 1];
   const next = lessons[i + 1];
   const body = await toHtml(l.body);
+  const base = `/learn/${m.slug}`;
 
   return (
     <article className="article lesson">
-      <Link className="back" href="/learn/">
-        All lessons
+      <Link className="back" href={`${base}/`}>
+        {m.title}
       </Link>
       <p className="lesson-kicker">
         Lesson {l.order} of {lessons.length} · {l.part} · {l.minutes} min
@@ -46,18 +52,18 @@ export default async function LessonPage({ params }: { params: { slug: string } 
 
       <div className="prose" dangerouslySetInnerHTML={{ __html: body }} />
 
-      {l.checks.length ? <CheckYourself slug={l.slug} checks={l.checks} /> : null}
+      {l.checks.length ? <CheckYourself id={`${m.slug}/${l.slug}`} checks={l.checks} /> : null}
 
-      {l.quizSection ? (
-        <a className="lesson-quiz" href={AP_QUIZ_URL}>
+      {l.quizSection && m.quizUrl ? (
+        <a className="lesson-quiz" href={m.quizUrl}>
           <span>Ready for more?</span>
-          Take the <strong>{l.quizSection}</strong> questions in the A&amp;P Quiz →
+          Take the <strong>{l.quizSection}</strong> questions in the {m.quizName} →
         </a>
       ) : null}
 
       <nav className="lesson-nav" aria-label="Lessons">
         {prev ? (
-          <Link href={`/learn/${prev.slug}/`}>
+          <Link href={`${base}/${prev.slug}/`}>
             <span>← Previous</span>
             {prev.title}
           </Link>
@@ -65,14 +71,14 @@ export default async function LessonPage({ params }: { params: { slug: string } 
           <span />
         )}
         {next ? (
-          <Link href={`/learn/${next.slug}/`} className="next">
+          <Link href={`${base}/${next.slug}/`} className="next">
             <span>Next →</span>
             {next.title}
           </Link>
         ) : (
-          <Link href="/learn/" className="next">
+          <Link href={`${base}/`} className="next">
             <span>Done →</span>
-            Back to all lessons
+            Back to {m.title}
           </Link>
         )}
       </nav>
