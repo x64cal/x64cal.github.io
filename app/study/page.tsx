@@ -5,6 +5,13 @@ export const metadata = {
 
 const tools = [
   {
+    name: "Learn A&P",
+    blurb: "A from-zero anatomy and physiology course: fifteen short lessons, every body system, with self-checks that lead into the A&P Quiz.",
+    tags: ["15 lessons", "Beginner"],
+    url: "/learn/",
+    accent: "var(--lime)",
+  },
+  {
     name: "ECG Rhythm Trainer",
     blurb: "Live monitor-style rhythm strips. Call the rhythm, learn the tells, and phone a paramedic for a hint.",
     tags: ["9 rhythms", "No-repeat"],
