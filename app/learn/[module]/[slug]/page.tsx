@@ -4,6 +4,7 @@ import { MODULES, getModule, getLessons } from "@/lib/learn";
 import { toHtml } from "@/lib/content";
 import CheckYourself from "@/components/CheckYourself";
 import StepOrder from "@/components/StepOrder";
+import OptionsSim from "@/components/OptionsSim";
 
 type P = { params: { module: string; slug: string } };
 
@@ -52,6 +53,8 @@ export default async function LessonPage({ params }: P) {
       ) : null}
 
       <div className="prose" dangerouslySetInnerHTML={{ __html: body }} />
+
+      {l.widget === "options-sim" ? <OptionsSim /> : null}
 
       {l.steps.length ? <StepOrder id={`${m.slug}/${l.slug}`} steps={l.steps} /> : null}
 

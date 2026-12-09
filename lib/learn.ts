@@ -56,6 +56,22 @@ export const MODULES: Module[] = [
     ],
     note: "Steps follow the general Headmaster format used for the Wisconsin exam, written in my own words and condensed in a few places. The official checklist in the current Wisconsin Nurse Aide Candidate Handbook and your instructor are the final word, so read the official version before test day.",
   },
+  {
+    slug: "options-trading",
+    title: "Options Trading Basics",
+    short: "Options",
+    unit: "Lesson",
+    intro:
+      "How options actually work, why some people make huge money with them, and why most people lose. Plain English, real math, and a simulator so you can see what happens to a trade before you ever put real money on one.",
+    blurb: "Calls, puts, time decay, the Greeks, and selling premium, with a live profit and loss simulator.",
+    howTo: [
+      "Go in order. Each lesson builds on the one before it.",
+      "Play with the simulator every time it shows up. Watching the numbers move teaches you more than reading about them.",
+      "Answer the Check yourself questions at the end of each lesson before moving on.",
+      "After the last lesson, open a free paper trading account and practice with fake money for at least a few months.",
+    ],
+    note: "This is education, not financial advice. I'm a nursing and EMS student, not a financial advisor. Options can lose money fast, and most people who trade them lose. Never trade with money you can't afford to lose.",
+  },
 ];
 
 export type Check = {
@@ -77,6 +93,7 @@ export type Lesson = {
   quizSection: string;
   checks: Check[];
   steps: string[];
+  widget: string;
   body: string;
 };
 
@@ -106,6 +123,7 @@ export function getLessons(module: string): Lesson[] {
         quizSection: data.quizSection ?? "",
         checks: data.checks ?? [],
         steps: data.steps ?? [],
+        widget: data.widget ?? "",
         body: content,
       } as Lesson;
     })

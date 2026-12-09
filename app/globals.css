@@ -442,3 +442,49 @@ main { padding: clamp(40px, 7vw, 88px) 0 96px; }
 .step-actions .btn.primary { background: var(--cyan); color: #04120f; }
 .step-actions .btn:disabled { opacity: .5; cursor: default; }
 @media (max-width: 560px) { .step { grid-template-columns: 26px 22px 1fr; } .step-arrows { grid-column: 3; justify-content: flex-end; } }
+
+/* options simulator */
+.sim { margin-top: 40px; padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+.sim h2 { font-size: 1.45rem; margin: 0 0 .3em; }
+.sim h3 { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 0 0 10px; font-weight: 500; }
+.sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.sim-chip { border: 1px solid var(--line); background: var(--panel2); color: var(--ink); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
+.sim-chip:hover { border-color: var(--cyan); color: var(--cyan); }
+.sim-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 22px; }
+@media (max-width: 680px) { .sim-grid { grid-template-columns: 1fr; } }
+.sim-toggles { display: flex; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.sim-toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.sim-toggle button { background: transparent; border: 0; color: var(--muted); font: inherit; font-weight: 600; padding: 8px 16px; cursor: pointer; }
+.sim-toggle button.on { background: var(--cyan); color: #04120f; }
+.sim-slider { display: block; margin-bottom: 12px; }
+.sim-slider-top { display: flex; justify-content: space-between; font-size: .88rem; color: var(--muted); margin-bottom: 4px; }
+.sim-slider-top strong { color: var(--ink); font-family: var(--mono); font-weight: 500; }
+.sim-slider input { width: 100%; accent-color: var(--cyan); }
+.sim-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.sim-stats > div { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); display: flex; flex-direction: column; gap: 3px; }
+.sim-stats span { font-size: .75rem; color: var(--muted); }
+.sim-stats strong { font-family: var(--mono); font-size: 1.15rem; font-weight: 500; }
+.sim-stats em { font-style: normal; font-size: .75rem; color: var(--muted); font-family: var(--mono); }
+.sim .pos { color: var(--lime); }
+.sim .neg { color: var(--alert); }
+.sim-scenario { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+.sim-result { margin: 6px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); color: var(--ink); }
+.sim-result.pos { border-color: var(--lime); }
+.sim-result.neg { border-color: var(--alert); }
+.sim-result.pos strong:last-of-type { color: var(--lime); }
+.sim-result.neg strong:last-of-type { color: var(--alert); }
+.sim-result strong { color: var(--ink); }
+.sim-chart { width: 100%; height: auto; margin-top: 18px; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; }
+.sim-grid-line { stroke: var(--line); stroke-width: 1; }
+.sim-zero { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 4 4; }
+.sim-strike { stroke: var(--amber); stroke-width: 1; stroke-dasharray: 3 4; opacity: .7; }
+.sim-axis { fill: var(--muted); font-family: var(--mono); font-size: 11px; }
+.sim-line-exp { fill: none; stroke: var(--lime); stroke-width: 2.4; }
+.sim-line-now { fill: none; stroke: var(--cyan); stroke-width: 2; stroke-dasharray: 6 4; }
+.sim-dot.pos { fill: var(--lime); }
+.sim-dot.neg { fill: var(--alert); }
+.sim-dot { stroke: var(--bg); stroke-width: 2; }
+.sim-legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: .8rem; color: var(--muted); margin: 10px 0 0; font-family: var(--mono); }
+.sim-legend .exp::before, .sim-legend .now::before { content: ""; display: inline-block; width: 16px; height: 0; border-top: 2.4px solid var(--lime); vertical-align: middle; margin-right: 6px; }
+.sim-legend .now::before { border-top: 2px dashed var(--cyan); }
+.sim-note { font-size: .8rem; color: var(--muted); margin: 12px 0 0; }
