@@ -5,20 +5,6 @@ export const metadata = {
 
 const tools = [
   {
-    name: "Learn A&P",
-    blurb: "A from-zero anatomy and physiology course: fifteen short lessons, every body system, with self-checks that lead into the A&P Quiz.",
-    tags: ["15 lessons", "Beginner"],
-    url: "/learn/anatomy-physiology/",
-    accent: "var(--lime)",
-  },
-  {
-    name: "CNA Skills Drills",
-    blurb: "Every Wisconsin nurse aide skill as a drag-and-drop drill. Put the steps in order until you can do it in your sleep.",
-    tags: ["18 skills", "Drag to order"],
-    url: "/learn/cna-skills/",
-    accent: "var(--lime)",
-  },
-  {
     name: "ECG Rhythm Trainer",
     blurb: "Live monitor-style rhythm strips. Call the rhythm, learn the tells, and phone a paramedic for a hint.",
     tags: ["9 rhythms", "No-repeat"],
